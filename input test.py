@@ -1,0 +1,6 @@
+fi_n = input("name:")
+f_n = input("family name:")
+b_t = input("blod type:")
+print("first name "+fi_n)
+print("family name "+f_n)
+print("blod type "+b_t)
